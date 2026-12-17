@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS game_rooms (
+  code TEXT PRIMARY KEY NOT NULL,
+  revision INTEGER NOT NULL DEFAULT 0,
+  expires INTEGER NOT NULL,
+  state TEXT NOT NULL
+);
