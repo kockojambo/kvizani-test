@@ -1,0 +1,51 @@
+body .brand,body:not(.party) .brand{mix-blend-mode:normal;clip-path:inset(1% round 12px)}
+.hero .hero-copy{position:relative;z-index:1}
+.hero .sample:before{right:99%;width:36%;height:104%;bottom:-2%;clip-path:polygon(25% 0,79% 0,79% 78%,100% 79%,100% 100%,0 100%,0 68%);border-radius:28px 0 0 24px}
+.hero .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hero .actions .btn{padding:.9em 4px;width:100%;font-size:clamp(15px,1.55vw,21px)}
+.hero .sample-words span{font-size:clamp(18px,2.4vw,33px)}
+.hero .sample-form input,.hero .sample-form button{min-height:46px}
+.catalog .quiz-card{min-width:0}.card-body h3{overflow-wrap:anywhere}
+.party .muted a,.party a[style*="d9fa68"]{color:#59217c!important;text-decoration:underline;text-underline-offset:3px}
+.party .choice-grid{align-items:stretch;grid-template-columns:repeat(3,minmax(0,1fr))}
+.party .choice-grid .pick{display:flex;flex-direction:column;justify-content:center;align-items:center;margin:0;min-width:0;border-radius:12px;gap:3px}
+.party .toggle{min-height:36px;padding:5px 0;line-height:1.4;font-weight:400;cursor:pointer}
+.party .toggle input{flex:0 0 19px;margin:0}
+.party .qr{background:white;width:min(224px,100%);height:auto;aspect-ratio:1;padding:6px}
+.party .team-line,.party .rank-row,.party .game-topline{flex-wrap:wrap;overflow-wrap:anywhere;row-gap:6px}
+.party .team-line>*,.party .party-grid>*,.party .host-question>*,.party .fields>*{min-width:0}
+.party .team-line .team-dot{flex-shrink:0}
+.party .party-shell h1,.party .question-stage h2{overflow-wrap:anywhere;text-wrap:balance}
+.party .party-panel .btn{min-height:44px}
+.party .party-shell.narrow{max-width:570px}
+.party .party-shell.narrow .field input{font-size:16px}
+@media(min-width:761px) and (max-width:960px){
+.hero .sample{margin-left:15%}.hero .sample:before{display:none}
+.hero .hero-content{grid-template-columns:42% 58%}.hero .sample{margin-left:6%}
+.hero .hero-copy p{font-size:18px}.hero h1{font-size:5.6vw}
+}
+@media(max-width:760px){
+.hero .actions .btn{font-size:clamp(14px,3.8vw,17px);min-height:46px}
+.hero .sample{margin-right:5px;box-shadow:4px 5px 0 #c5b5eb}
+.hero .sample-words span{font-size:clamp(16px,5vw,27px);padding:8px 2px}
+.hero .sample-form{margin-top:12px}.sample-reveal{min-height:36px}
+.catalog .card-body h3{font-size:clamp(18px,4.9vw,22px)}
+.party .party-shell{padding:18px 14px 32px}
+.party .party-shell h1{font-size:clamp(32px,9vw,44px);margin:8px 0 12px}
+.party .party-lead{font-size:16px;margin-bottom:16px}
+.party .party-panel,.party .question-stage{padding:18px 14px;border-radius:17px}
+.party .party-home-links{grid-template-columns:1fr}
+.party .party-header{gap:8px;padding:12px 14px}
+.party #roleLabel{text-align:center;line-height:1.2}
+.party .fields{gap:14px}
+.party .choice-grid .pick{padding:10px 3px;font-size:13px}
+.party .choice-grid .pick strong{min-height:2.7em;display:grid;place-items:center}
+.party .party-grid,.party .host-question{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:370px){
+.party .party-header .brand{width:105px}.party .party-header #roleLabel{font-size:12px}
+.party .choice-grid{grid-template-columns:1fr}
+.party .choice-grid .pick{flex-direction:row;justify-content:space-between;padding:12px}
+.party .choice-grid .pick strong{min-height:0}
+.hero .sample h2{font-size:23px}
+}
